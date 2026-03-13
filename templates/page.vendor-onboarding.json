@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "vendor_onboarding": {
+      "type": "vendor-onboarding",
+      "settings": {
+        "title": "Apply to Become a Vendor",
+        "subtitle": "Join our marketplace powered by Shipturtle and reach thousands of customers. Fill out the application below and our team will review your submission.",
+        "show_benefits": true,
+        "benefits_title": "Why Sell With Us?",
+        "benefit_1": "Access to a growing customer base",
+        "benefit_2": "Seamless multi-vendor order management via Shipturtle",
+        "benefit_3": "Automated payouts and commission tracking",
+        "benefit_4": "Dedicated vendor support and onboarding assistance",
+        "form_heading": "Vendor Application Form",
+        "submit_label": "Submit Application",
+        "success_message": "Thank you for applying! We'll review your application and be in touch within 2-3 business days.",
+        "disclaimer": "By submitting this form you agree to our terms and conditions. All applications are reviewed manually and we'll contact you via email.",
+        "padding_top": 60,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "vendor_onboarding"
+  ]
+}
